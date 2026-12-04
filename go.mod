@@ -3,7 +3,7 @@ module github.com/amirreza-azadmehr/dlyven
 go 1.25.0
 
 require (
-	github.com/ulikunitz/xz v0.5.17
+	github.com/ulikunitz/xz v0.5.18
 	github.com/wailsapp/wails/v2 v2.12.0
 	golang.org/x/sys v0.45.0
 	golang.org/x/text v0.37.0
